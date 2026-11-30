@@ -1,14 +1,32 @@
-function calculerSurface(largeur, longeur){
-    return largeur* longeur;
+let notes = [12,14,16,18,7,7777,20];
+
+
+function calculerSomme(tableau){
+    let somme =0;
+
+    for(let i=0; i< tableau.length;i++){
+        somme= tableau[i]+ somme;
+    }
+    return somme;
 }
 
-function max(surface){
-    return surface > 100;
+function calculerMoyenne(tableau){
+    let moyenne = calculerSomme(tableau)/tableau.length;
+    return moyenne;
 }
 
 
-let resultSurface = calculerSurface(12,10);
-let checkSurface = max(resultSurface);
+function trouverMax(tableau){
+    let max = tableau[0];
 
-console.log("le resultat :"+ resultSurface);
-console.log("check est :"+ checkSurface);
+    for(let i=0; i<tableau.length; i++){
+        if(tableau[i]> max){
+            max = tableau[i];
+        }
+    }
+    return max;
+}
+
+console.log("la somme est:  "+ calculerSomme(notes));
+console.log("la Moyenne est:  "+ calculerMoyenne(notes).toFixed(2));
+console.log("max  est:  "+ trouverMax(notes));
