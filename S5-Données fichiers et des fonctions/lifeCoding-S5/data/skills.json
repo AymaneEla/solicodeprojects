@@ -1,0 +1,14 @@
+[
+    {
+        "name": "Project HTML",
+        "text": "HTML (HyperText Markup Language) est le langage de balisage standard utilisé pour créer et structurer le contenu des pages web."
+    },
+    {
+        "name": "Project CSS",
+        "text": "CSS (Cascading Style Sheets) est le langage utilisé pour mettre en forme et styliser les pages web."
+    },
+    {
+        "name": "Project JS",
+        "text": "JavaScript est le langage de programmation qui rend les pages web interactives."
+    }
+]
