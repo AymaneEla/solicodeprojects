@@ -7,6 +7,6 @@ $profile = get_profile();
 
 $navigation=get_navigation();
 
-$skills=get_skills();
+$projects=get_projects();
 
 require 'index-tamplate.php';

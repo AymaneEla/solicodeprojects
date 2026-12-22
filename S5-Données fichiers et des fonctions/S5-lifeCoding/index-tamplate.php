@@ -39,7 +39,7 @@
         <section class="skills">
             <h2><span><?= $profile['titleSkills']?></span></h2>
             <div class="cards-list">
-                <?php foreach($skills as $ski): ?>
+                <?php foreach($projects as $ski): ?>
                 <div class="card">
                     <h3><?= htmlspecialchars($ski['name']) ?></h3>
                     <img class="imgProject" src="img/<?= htmlspecialchars($profile['image']) ?>" alt="profile image" class="profileImg">

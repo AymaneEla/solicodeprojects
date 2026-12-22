@@ -17,6 +17,6 @@ function get_profile(){
 function get_navigation(){
     return get_name('navigation.json');
 }
-function get_skills(){
-    return get_name('skills.json');
+function get_projects(){
+    return get_name('projects.json');
 }
